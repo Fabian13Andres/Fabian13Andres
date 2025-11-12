@@ -12,5 +12,5 @@
 -->
 
 <div>
-  <img src="[https://github.com/user-attachments/assets/ddf1c109-eb77-4f71-88bd-6a4ad4942bc1](https://i.imgur.com/3AgRN.jpg)">
+  <img src="https://i.imgur.com/3AgRN.jpeg">
 </div>
